@@ -3,7 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
-import '../features/auth/presentation/home_screen.dart';
+import '../features/campaigns/presentation/campaigns_list_screen.dart';
 import '../features/auth/presentation/login_screen.dart';
 import '../features/auth/presentation/register_screen.dart';
 
@@ -35,10 +35,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       if (loggedIn && onAuthPage) return '/';
       return null;
     },
-    routes: [
-        GoRoute(path: '/', builder: (_, _) => const HomeScreen()),
-        GoRoute(path: '/login', builder: (_, _) => const LoginScreen()),
-        GoRoute(path: '/register', builder: (_, _) => const RegisterScreen()),
+      routes: [
+      GoRoute(path: '/', builder: (_, _) => const CampaignsListScreen()),
+      GoRoute(path: '/login', builder: (_, _) => const LoginScreen()),
+      GoRoute(path: '/register', builder: (_, _) => const RegisterScreen()),
     ],
   );
 });
