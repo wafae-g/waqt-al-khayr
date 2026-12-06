@@ -1,32 +1,13 @@
 {
   "project_info": {
-    "project_number": "111123276995",
-    "project_id": "waqt-al-khayr",
-    "storage_bucket": "waqt-al-khayr.firebasestorage.app"
+    "project_number": "174770544894",
+    "project_id": "waqt-al-khayr-85c16",
+    "storage_bucket": "waqt-al-khayr-85c16.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:111123276995:android:4391dde26efc9b03b5ee76",
-        "android_client_info": {
-          "package_name": "com.example.waqt_al_khayr"
-        }
-      },
-      "oauth_client": [],
-      "api_key": [
-        {
-          "current_key": "AIzaSyAtgnPOFk1FqIUBR2SLZuyF-JYpJEsyzi8"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": []
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:111123276995:android:2672f242c3ed4a9db5ee76",
+        "mobilesdk_app_id": "1:174770544894:android:348d86763c52885e5ec5af",
         "android_client_info": {
           "package_name": "com.waqtalkhayr.waqt_al_khayr"
         }
@@ -34,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAtgnPOFk1FqIUBR2SLZuyF-JYpJEsyzi8"
+          "current_key": "AIzaSyA9UDhjpbuJoTSZukAH_18FdH6kp6UL0yE"
         }
       ],
       "services": {

@@ -41,46 +41,44 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCH03JxybkaoZfTLGJ6BIEJbP8Ygbleiy8',
-    appId: '1:111123276995:web:4dbad7dc460908d7b5ee76',
-    messagingSenderId: '111123276995',
-    projectId: 'waqt-al-khayr',
-    authDomain: 'waqt-al-khayr.firebaseapp.com',
-    storageBucket: 'waqt-al-khayr.firebasestorage.app',
+    apiKey: 'AIzaSyBxRmWuHIPKVQApQkyL7CgioZYENGDVssA',
+    appId: '1:174770544894:web:b8641318077ca7755ec5af',
+    messagingSenderId: '174770544894',
+    projectId: 'waqt-al-khayr-85c16',
+    authDomain: 'waqt-al-khayr-85c16.firebaseapp.com',
+    storageBucket: 'waqt-al-khayr-85c16.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAtgnPOFk1FqIUBR2SLZuyF-JYpJEsyzi8',
-    appId: '1:111123276995:android:2672f242c3ed4a9db5ee76',
-    messagingSenderId: '111123276995',
-    projectId: 'waqt-al-khayr',
-    storageBucket: 'waqt-al-khayr.firebasestorage.app',
+    apiKey: 'AIzaSyA9UDhjpbuJoTSZukAH_18FdH6kp6UL0yE',
+    appId: '1:174770544894:android:348d86763c52885e5ec5af',
+    messagingSenderId: '174770544894',
+    projectId: 'waqt-al-khayr-85c16',
+    storageBucket: 'waqt-al-khayr-85c16.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBecj4kMZ50-Z6tbiqMwApqqyyH6DgjAyo',
-    appId: '1:111123276995:ios:afbee65bed8aebaab5ee76',
-    messagingSenderId: '111123276995',
-    projectId: 'waqt-al-khayr',
-    storageBucket: 'waqt-al-khayr.firebasestorage.app',
+    apiKey: 'AIzaSyBnLHaFrHr9Wv10ACXYDCBtnEULvuXW_WA',
+    appId: '1:174770544894:ios:e65bc68f42c91c075ec5af',
+    messagingSenderId: '174770544894',
+    projectId: 'waqt-al-khayr-85c16',
+    storageBucket: 'waqt-al-khayr-85c16.firebasestorage.app',
     iosBundleId: 'com.waqtalkhayr.waqtAlKhayr',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBecj4kMZ50-Z6tbiqMwApqqyyH6DgjAyo',
-    appId: '1:111123276995:ios:afbee65bed8aebaab5ee76',
-    messagingSenderId: '111123276995',
-    projectId: 'waqt-al-khayr',
-    storageBucket: 'waqt-al-khayr.firebasestorage.app',
+    apiKey: 'AIzaSyBnLHaFrHr9Wv10ACXYDCBtnEULvuXW_WA',
+    appId: '1:174770544894:ios:e65bc68f42c91c075ec5af',
+    messagingSenderId: '174770544894',
+    projectId: 'waqt-al-khayr-85c16',
+    storageBucket: 'waqt-al-khayr-85c16.firebasestorage.app',
     iosBundleId: 'com.waqtalkhayr.waqtAlKhayr',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCH03JxybkaoZfTLGJ6BIEJbP8Ygbleiy8',
-    appId: '1:111123276995:web:28694741dbcbdb40b5ee76',
-    messagingSenderId: '111123276995',
-    projectId: 'waqt-al-khayr',
-    authDomain: 'waqt-al-khayr.firebaseapp.com',
-    storageBucket: 'waqt-al-khayr.firebasestorage.app',
+    apiKey: 'AIzaSyBxRmWuHIPKVQApQkyL7CgioZYENGDVssA',
+    appId: '1:174770544894:web:528af6a080c088435ec5af',
+    messagingSenderId: '174770544894',
+    projectId: 'waqt-al-khayr-85c16',
+    authDomain: 'waqt-al-khayr-85c16.firebaseapp.com',
+    storageBucket: 'waqt-al-khayr-85c16.firebasestorage.app',
   );
 }

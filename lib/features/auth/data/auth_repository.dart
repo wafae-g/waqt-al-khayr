@@ -42,4 +42,9 @@ class AuthRepository {
     if (!doc.exists) return null;
     return AppUser.fromMap(uid, doc.data()!);
   }
+    Stream<AppUser?> watchUser(String uid) {
+    return _db.collection('users').doc(uid).snapshots().map(
+          (doc) => doc.exists ? AppUser.fromMap(uid, doc.data()!) : null,
+        );
+  }
 }

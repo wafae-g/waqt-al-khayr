@@ -1,6 +1,7 @@
 import 'package:firebase_core/firebase_core.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+import 'core/router.dart';
 import 'firebase_options.dart';
 
 void main() async {
@@ -11,15 +12,15 @@ void main() async {
   runApp(const ProviderScope(child: MyApp()));
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends ConsumerWidget {
   const MyApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
+  Widget build(BuildContext context, WidgetRef ref) {
+    return MaterialApp.router(
       title: 'Waqt Al Khayr',
       theme: ThemeData(useMaterial3: true, colorSchemeSeed: Colors.green),
-      home: const Scaffold(body: Center(child: Text('Waqt Al Khayr'))),
+      routerConfig: ref.watch(routerProvider),
     );
   }
 }
